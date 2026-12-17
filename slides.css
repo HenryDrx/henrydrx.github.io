@@ -318,7 +318,7 @@
 .slides .skill-row{grid-template-columns:21% 79%;padding-block:clamp(14px,2.5vh,32px)}
 .slides #skills{padding-block:clamp(44px,6.5vh,100px)}
 .skills-scroll{min-width:0}
-.skills-scroll>div{font:1.5rem/1.25 var(--serif);letter-spacing:-.038em;display:flex;flex-wrap:wrap;row-gap:.25em;transition:transform .36s var(--ease)}
+.skills-scroll>div{font:1.5rem/1.25 var(--serif);letter-spacing:-.038em;display:flex;flex-wrap:wrap;row-gap:.25em}
 .skill-line{width:100%;display:flex;align-items:center;justify-content:center}
 .skills-scroll a,.skills-scroll span{white-space:nowrap;flex:none}
 .skill-line>*+*::before{content:"✳";display:inline-block;width:2.5em;font:.54em/1 system-ui;text-align:center;vertical-align:.18em;color:var(--accent)}
@@ -397,7 +397,13 @@
  .hobbies figcaption h3{margin:0}
 }
 
-/* A punched ticket with an instrument specific to each project. */
+#dayflow .coming-soon{
+  display:inline-flex;align-items:center;gap:.7em;min-height:clamp(44px,6vh,53px);
+  color:#b7caff;font:500 .875rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase
+}
+.coming-soon::before{content:"";width:.52em;height:.52em;border-radius:50%;background:currentColor}
+
+/* Project ticket */
 .explore {
   --stub:4.25em;
   --cut:radial-gradient(circle at top right,transparent 4px,#000 4.6px) top,
@@ -427,7 +433,6 @@
 .explore .stamp:before {transition-delay:.18s}
 .explore svg {width:2.35em;height:auto;position:relative}
 .dial .needle {transform-origin:22px 22px;transform:rotate(22deg);transition:transform .55s var(--ease)}
-.blocks rect {transition:transform .5s var(--ease)}
 .explore:focus-visible {outline-color:#b8ceff;outline-offset:7px}
 .explore:is(:hover,:focus-visible,:active) {
   color:white;transform:translateY(-4px) rotate(-1.6deg);
@@ -440,9 +445,6 @@
 .explore:is(:hover,:focus-visible,:active) .flap em {transform:translateY(0)}
 .explore:is(:hover,:focus-visible,:active) .stamp:after {border-color:#ffffff65}
 .explore:is(:hover,:focus-visible,:active) .needle {transform:rotate(160deg);transition-timing-function:cubic-bezier(.16,1.45,.48,1)}
-.explore:is(:hover,:focus-visible,:active) .blocks rect:first-child {transform:translateX(16px)}
-.explore:is(:hover,:focus-visible,:active) .blocks rect:nth-child(2) {transform:translateX(-12px);transition-delay:.06s}
-.explore:is(:hover,:focus-visible,:active) .blocks rect:nth-child(n+3) {transform:translateX(7px);transition-delay:.12s}
 .explore:active {transform:translateY(1px);filter:none}
 .study-actions .repo {display:inline-flex;gap:9px;align-items:center;font-weight:550;text-decoration:none;min-height:44px}
 .study-actions .repo:hover {text-decoration:underline}
