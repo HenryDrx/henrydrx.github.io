@@ -1,0 +1,12 @@
+Ferrari 458 Italia by vicent091036
+https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Source GLB via the Three.js car example
+https://github.com/mrdoob/three.js/blob/r170/examples/models/gltf/ferrari.glb
+https://github.com/mrdoob/three.js/issues/23089
+
+Changes for Corner Lab include duplicate face removal, reduced mesh density,
+removal of unused UVs, meshopt compression, new materials, lighting and
+animated wheels and brake lamps. The simulation data is separate.
